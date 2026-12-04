@@ -1,15 +1,17 @@
-CFLAGS = -Wall -O3
+CC ?= gcc
+CFLAGS += -Wall -O3
 
-SRCS = i.c
-OBJS = $(SRCS:.c=.o)
 BIN = i
+SRC = i.c
+OBJ = $(SRC:.c=.o)
 
+$(BIN): $(OBJ)
+	$(CC) -o $(BIN) $(OBJ)
+
+.PHONY: all clean
 
 all: $(BIN)
 
-$(BIN): $(OBJS)
-	$(CC) -o $(BIN) $(OBJS)
-
 clean:
-	$(RM) $(BIN) $(OBJS)
+	$(RM) $(BIN) $(OBJ)
 
