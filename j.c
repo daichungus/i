@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main(const int argc, const char *argv[]) {
-	printf("i\n");
+	printf("j\n");
 	return 0;
 }

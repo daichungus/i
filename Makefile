@@ -1,8 +1,8 @@
 CC ?= gcc
 CFLAGS += -Wall -O3
 
-BIN = i
-SRC = i.c
+BIN = j
+SRC = j.c
 OBJ = $(SRC:.c=.o)
 
 $(BIN): $(OBJ)
@@ -14,4 +14,3 @@ all: $(BIN)
 
 clean:
 	$(RM) $(BIN) $(OBJ)
-
